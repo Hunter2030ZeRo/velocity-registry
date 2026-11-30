@@ -1,8 +1,8 @@
-# Upstream release: https://github.com/dandavison/delta/releases/tag/0.21.2
+# Upstream release: https://github.com/dandavison/delta/releases/tag/0.23.0
 # SHA-256 source: GitHub release asset digest, locally rehashed and matched.
 schema = 1
 name = "delta"
-version = "0.21.2"
+version = "0.23.0"
 description = "Syntax-highlighting pager for git, diff, grep, and blame output"
 homepage = "https://github.com/dandavison/delta"
 license = "MIT"
@@ -12,8 +12,8 @@ conflicts = []
 
 [[artifacts]]
 target = "x86_64-pc-windows-msvc"
-url = "https://github.com/dandavison/delta/releases/download/0.21.2/delta-0.21.2-x86_64-pc-windows-msvc.zip"
-sha256 = "494af2013670f0304320d5e3ab5496274e5dd95cb1ce442181e3ce677f56af3d"
+url = "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-x86_64-pc-windows-msvc.zip"
+sha256 = "8dafc839dec532f0c6aab7cbbdb346d61f86774f27a910e0d3ecc1e36a5c2423"
 archive = "zip"
 strip_components = 1
 
@@ -23,8 +23,8 @@ name = "delta.exe"
 
 [[artifacts]]
 target = "x86_64-unknown-linux-gnu"
-url = "https://github.com/dandavison/delta/releases/download/0.21.2/delta-0.21.2-x86_64-unknown-linux-gnu.tar.gz"
-sha256 = "5d41046c4ada17e7d080e1e5dbbd46544146bb5597e2ab56881a8c594272cd06"
+url = "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-x86_64-unknown-linux-gnu.tar.gz"
+sha256 = "eca9c305f0164bc51413f68aa0722c5bf9d879881fe006a65464ff4325519f26"
 archive = "tar.gz"
 strip_components = 1
 
@@ -34,8 +34,8 @@ name = "delta"
 
 [[artifacts]]
 target = "aarch64-unknown-linux-gnu"
-url = "https://github.com/dandavison/delta/releases/download/0.21.2/delta-0.21.2-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "36dca3ddb293d2fa635aa2bf9c53c0ba2d38dcd749290d81c6685974cf3799c4"
+url = "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "372f3247b8a53201f254a914afebf168e56428d2bb4a2066c6cdf917c6a2ba21"
 archive = "tar.gz"
 strip_components = 1
 
@@ -45,8 +45,8 @@ name = "delta"
 
 [[artifacts]]
 target = "x86_64-unknown-linux-musl"
-url = "https://github.com/dandavison/delta/releases/download/0.21.2/delta-0.21.2-x86_64-unknown-linux-musl.tar.gz"
-sha256 = "d4c55c9b9991c308cad84412e8a8afdc990779e4dd021f6ebb277a4249719b9f"
+url = "https://github.com/dandavison/delta/releases/download/0.23.0/delta-0.23.0-x86_64-unknown-linux-musl.tar.gz"
+sha256 = "1472cad04c27ef25e986a04bdec77f8eb0c2ba3b1a8c9c0a5ac5440e2a10c17a"
 archive = "tar.gz"
 strip_components = 1
 
