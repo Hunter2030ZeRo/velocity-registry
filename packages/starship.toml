@@ -1,8 +1,8 @@
-# Upstream release: https://github.com/starship/starship/releases/tag/v1.28.0
+# Upstream release: https://github.com/starship/starship/releases/tag/v1.28.1
 # SHA-256 source: GitHub release asset digest, locally rehashed and matched.
 schema = 1
 name = "starship"
-version = "1.28.0"
+version = "1.28.1"
 description = "Fast, customizable cross-shell prompt"
 homepage = "https://github.com/starship/starship"
 license = "ISC"
@@ -12,8 +12,8 @@ conflicts = []
 
 [[artifacts]]
 target = "x86_64-pc-windows-msvc"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-pc-windows-msvc.zip"
-sha256 = "072c2829e53d009b32bfa11a176900c2e7ee8348245bcc5b48e4f283519be227"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.zip"
+sha256 = "902e7e321b0021e88a27d4faabd0d04798346a18721b857f139ef62e2d532601"
 archive = "zip"
 strip_components = 0
 
@@ -23,8 +23,8 @@ name = "starship.exe"
 
 [[artifacts]]
 target = "aarch64-pc-windows-msvc"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-pc-windows-msvc.zip"
-sha256 = "79d95a4bc7158974e014000c5eaf9e8ec8b0d8747f412e75490c563d8bc5eb27"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-pc-windows-msvc.zip"
+sha256 = "8036aa2d863278520252406757e55966e870b3ee5daf5bfd4b521c78b7d280d1"
 archive = "zip"
 strip_components = 0
 
@@ -34,8 +34,8 @@ name = "starship.exe"
 
 [[artifacts]]
 target = "x86_64-unknown-linux-gnu"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-gnu.tar.gz"
-sha256 = "354eb37cf2e7ccbaead900d07e7b2f20e3e981ad0b2e6ea1390572fc5cb1d136"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-gnu.tar.gz"
+sha256 = "8bff47a7f67f38cd540eb2de91e7a9664b23653de6721484e248e86aa948a0b0"
 archive = "tar.gz"
 strip_components = 0
 
@@ -45,8 +45,8 @@ name = "starship"
 
 [[artifacts]]
 target = "x86_64-unknown-linux-musl"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-musl.tar.gz"
-sha256 = "fbb1a6b10f148b0cc7a174601430d0f29b80df2a115f2ab2cfc3b1c744df0e04"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz"
+sha256 = "e37c84a07c3ed34da273934c2474380ddac1f1c67a6593051e8a938b04e3e168"
 archive = "tar.gz"
 strip_components = 0
 
@@ -56,8 +56,8 @@ name = "starship"
 
 [[artifacts]]
 target = "aarch64-unknown-linux-musl"
-url = "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz"
-sha256 = "d29296faadd11db877086492dca0a3e8bb042ddaf9c3501323102a35ea20a499"
+url = "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz"
+sha256 = "d75976c3c9dc52da148657e7615ac04f7aa93ae0c87e5c67cd938e252812bdb4"
 archive = "tar.gz"
 strip_components = 0
 

@@ -1,8 +1,8 @@
-# Upstream release: https://github.com/astral-sh/uv/releases/tag/0.13.15
+# Upstream release: https://github.com/astral-sh/uv/releases/tag/0.14.0
 # SHA-256 source: GitHub release asset digest, locally rehashed and matched.
 schema = 1
 name = "uv"
-version = "0.13.15"
+version = "0.14.0"
 description = "Fast Python package and project manager"
 homepage = "https://github.com/astral-sh/uv"
 aliases = ["uvx"]
@@ -11,8 +11,8 @@ conflicts = []
 
 [[artifacts]]
 target = "x86_64-pc-windows-msvc"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-pc-windows-msvc.zip"
-sha256 = "acd56d3aa1f34368c52f7f5d3230abdf3e17f43247c396c0096821f5219b5c6c"
+url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip"
+sha256 = "4599e5fcab7f4eb1c1524c2ead0a95f825971b5d32015cdc22477193b4b7e27f"
 archive = "zip"
 strip_components = 0
 
@@ -30,8 +30,8 @@ name = "uvw.exe"
 
 [[artifacts]]
 target = "aarch64-pc-windows-msvc"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-pc-windows-msvc.zip"
-sha256 = "3992b7145b046670430ef0b7797c6df30072f934c944cc3cd0ef67630eef2055"
+url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-pc-windows-msvc.zip"
+sha256 = "8499027486706f43a068b484e8ff22cc2eafe84d9207da46de848832544ff404"
 archive = "zip"
 strip_components = 0
 
@@ -49,8 +49,8 @@ name = "uvw.exe"
 
 [[artifacts]]
 target = "x86_64-unknown-linux-gnu"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-unknown-linux-gnu.tar.gz"
-sha256 = "0bfe1e1319fcf977189b2cae1e39de6525f9412714a580b5c6d209d03e7dceab"
+url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-gnu.tar.gz"
+sha256 = "5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
 archive = "tar.gz"
 strip_components = 1
 
@@ -64,8 +64,8 @@ name = "uvx"
 
 [[artifacts]]
 target = "aarch64-unknown-linux-gnu"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "9c7ffc5ef480251577f6388ef1c09b5d717a61df5b23bdbd03ebf63ee9102767"
+url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "8c02faed8eca1fba99194a9ee56c4795ff78d894bb28559cc2898257d7a88fef"
 archive = "tar.gz"
 strip_components = 1
 
@@ -79,8 +79,8 @@ name = "uvx"
 
 [[artifacts]]
 target = "x86_64-unknown-linux-musl"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-unknown-linux-musl.tar.gz"
-sha256 = "9312d81a64fc84137f4dadcd7159dbe5d646abb5d1d409a7f3c5a3ba2f6eed3b"
+url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-musl.tar.gz"
+sha256 = "faea6f7a44be208b108a0356a889cad02491e558920276c8622cf8c9d2caca08"
 archive = "tar.gz"
 strip_components = 1
 
@@ -94,8 +94,8 @@ name = "uvx"
 
 [[artifacts]]
 target = "aarch64-unknown-linux-musl"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-unknown-linux-musl.tar.gz"
-sha256 = "eab6756903bfbaf27015064efa62cf673666824af90cae099f5ba309005fd133"
+url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-unknown-linux-musl.tar.gz"
+sha256 = "b2e6fd5c9810c7a510850c23d53b673c46c38cbdf88c20c20a4e2f2fcc6c699c"
 archive = "tar.gz"
 strip_components = 1
 
